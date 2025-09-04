@@ -1,0 +1,7 @@
+version: '3.3'
+
+services:
+  inventory-control-web:
+    build: .
+    volumes:
+      - .:/var/www
