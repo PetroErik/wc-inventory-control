@@ -1,0 +1,9 @@
+{
+    "store_name": {
+        "url": "http://example.com",
+        "api": {
+            "key": "public key",
+            "secret": "secret key"
+        }
+    }
+}
