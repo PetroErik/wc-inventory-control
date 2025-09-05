@@ -20,3 +20,6 @@ sh: ## Opens a shell in running container
 
 deliveo:
 	$(PHP) php scripts/deliveo.php
+
+deliveo-full:
+	$(PHP) php scripts/deliveo.php 1
