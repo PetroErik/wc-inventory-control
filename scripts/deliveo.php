@@ -1,3 +1,5 @@
 <?php
 
-echo 'Hello Deliveo!' . PHP_EOL;
+require_once __DIR__ . '/../vendor/autoload.php';
+
+\App\InventoryControlExecutor::create('deliveo')->execute(true);
